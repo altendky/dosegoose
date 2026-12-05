@@ -20,7 +20,7 @@ repository = "https://github.com/altendky/dosegoose"
 
 [workspace.dependencies]
 dosegoose = { path = ".", version = "0.1.0" }
-eframe = "0.37.0"
+eframe = "0.38.0"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.145"
 uniffi = "0.33.0"
