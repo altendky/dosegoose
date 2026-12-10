@@ -3,7 +3,7 @@ locked = true
 http_timeout = "120s"
 
 [tools]
-python = "3.14.10"
+python = "3.14.11"
 uv = "0.13.13"
 "pipx:pre-commit" = "4.7.0"
 "aqua:EmbarkStudios/cargo-deny" = "0.22.3"
