@@ -14,7 +14,7 @@ ksp = "2.3.15"
 jna = "5.19.1"
 serialization = "1.13.0"
 play-services-location = "21.4.0"
-fragment = "1.9.1"
+fragment = "1.9.2"
 
 [libraries]
 activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity-compose" }
