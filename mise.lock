@@ -6,6 +6,7 @@ lockfile_version = 2
 version = "0.22.3"
 backend = "aqua:EmbarkStudios/cargo-deny"
 specifiers = ["0.22.3"]
+unsupported_platforms = ["macos-x64"]
 
 [tools."aqua:EmbarkStudios/cargo-deny"."platforms.linux-arm64"]
 checksum = "sha256:7058ed596d0c395c793f8b9da2a5f9c1701bcf80988bead0e3774b30fc15b68d"
@@ -96,9 +97,9 @@ backend = "cargo:cargo-ndk"
 specifiers = ["4.1.2"]
 
 [[tools."cargo:lychee"]]
-version = "0.24.2"
+version = "0.25.0"
 backend = "cargo:lychee"
-specifiers = ["0.24.2"]
+specifiers = ["0.25.0"]
 
 [[tools."cargo:mdbook"]]
 version = "0.5.4"
